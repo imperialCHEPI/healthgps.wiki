@@ -1,7 +1,7 @@
 [Home](https://github.com/imperialCHEPI/healthgps/wiki)
 
 ### User Guide
-* Quick Start
+* [Quick Start](https://imperialchepi.github.io/healthgps/getstarted)
 * Policy Design
 * Development
 
