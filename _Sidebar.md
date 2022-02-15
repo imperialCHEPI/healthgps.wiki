@@ -1,7 +1,7 @@
 [Home](https://github.com/imperialCHEPI/healthgps/wiki)
 
 ### Health GPS
-* [Quick Start](https://github.com/imperialCHEPI/healthgps/wiki/quickstart)
+* [Quick Start](https://github.com/imperialCHEPI/healthgps/wiki/QuickStart)
 * User Guide
 * Developer Guide
 
