@@ -12,9 +12,7 @@ The model uses proprietary equations to account for a variety of complex interac
 
 National dietary surveys from various European countries are analysed with a view to build a comprehensive model of childhood obesity. The model estimates yearly changes in physical activity, diet, energy balance, and Body Mass Index (BMI) using statistical models calibrated using dietary and anthropometric surveys. These dynamics include measures of physical activity expressed in metabolic equivalents (METs) and macronutrients intakes measures including grams of fat, carbohydrates, protein, fibre, salt, and sugar. The general concept for an EBM is shown below (top diagram), and a possible Health GPS translation provided for illustration purpose.
 
-|![Health GPS Components](/images/energy_balance_model.png)|
-|:--:|
-|*Energy balance model structure example*|
+[[/images/energy_balance_model.png|Energy balance model]]
 
 The calibration of the equations is carried out outside of the model by gender for children and adults separately to ensure capturing gender- and age-related differences. Emphasis is placed on capturing the rapid growth and changes in children BMIs. International anthropometric references are used to properly classify individuals as normal weight, overweight or obese. This classification is used throughout the simulation to identify children with growth problems and devise appropriate policies and interventions to tackle the health issues.
 
